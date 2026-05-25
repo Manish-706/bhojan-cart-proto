@@ -14,7 +14,7 @@ export function OrderManagement() {
   return (
     <SectionCard title="Order Management" dropdownLabel="Last 24 hr" className="min-h-[270px]">
       <div className="-mx-4 overflow-x-auto px-4">
-        <table className="w-full min-w-[560px] border-separate border-spacing-0 text-left">
+        <table className="w-full min-w-full border-separate border-spacing-0 text-left">
           <thead>
             <tr className="bg-bg-muted">
               {columns.map((col) => (

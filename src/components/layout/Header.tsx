@@ -6,7 +6,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-30 h-[var(--header-height)] shrink-0 bg-bg-page shadow-[var(--shadow-header)]">
-      <div className="flex h-full items-center justify-between gap-3 px-5">
+      <div className="flex h-full items-center justify-between gap-3 px-4 sm:px-5">
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <button
             type="button"

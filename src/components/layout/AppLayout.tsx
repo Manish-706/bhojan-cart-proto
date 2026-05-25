@@ -15,7 +15,7 @@ function LayoutContent() {
 
       <div className="flex min-h-dvh min-w-0 flex-col min-[1200px]:ml-[var(--sidebar-width)]">
         <Header />
-        <main className="min-w-0 flex-1 px-6 pb-6 pt-4">
+        <main className="min-w-0 flex-1 px-4 pb-6 pt-4 sm:px-6">
           <Outlet />
         </main>
       </div>
